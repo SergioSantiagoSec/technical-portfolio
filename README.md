@@ -8,10 +8,10 @@ I use AI-assisted development as a learning and engineering tool. My work includ
 
 | Project | Focus | Status |
 | --- | --- | --- |
-| [Cardinal](projects/cardinal.md) | Application security, automation, testing, data integrity | Development prototype |
-| [Chronos](projects/chronos.md) | Hardware restoration, Linux administration, troubleshooting | Core recovery validated |
-| [NerveGear](projects/nervegear.md) | Android/VR diagnostics, performance monitoring, secure configuration | Ongoing lab |
-| [Java](projects/java.md) | AI-assisted workflow automation, task authorization, version control | In development |
+| [AI-Integrated Application Development](projects/application-security.md) | Application security, automation, testing, data integrity | Development prototype |
+| [Hardware Restoration and Linux Administration](projects/linux-administration.md) | Hardware restoration, Linux administration, troubleshooting | Core recovery validated |
+| [Android and VR Systems Diagnostics](projects/android-vr-diagnostics.md) | Android/VR diagnostics, performance monitoring, secure configuration | Ongoing lab |
+| [Secure AI Workflow Automation](projects/ai-workflow-automation.md) | AI-assisted workflow automation, task authorization, version control | In development |
 | [Local AI experimentation](projects/local-ai.md) | Local LLMs, APIs, model evaluation, resource monitoring | Personal learning lab |
 
 ## Technical areas
